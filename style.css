@@ -1,0 +1,572 @@
+* {
+  font-family: "Roboto", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root {
+  --bg-color: #0ea5e9;
+  --white-color: #fff;
+  --bg-secondary: #0c4a6e;
+  --text-primary: #0f172a;
+  --text-secondary: #64748b;
+  --text-tertiary: #94a3b8;
+  --button-color: linear-gradient(135deg, #0ea5e9, #0284c7);
+  --button-color-hover: linear-gradient(135deg, #0284c7, #0369a1);
+}
+body {
+  overflow-x: hidden;
+}
+.heading {
+  font-size: 38px;
+  font-weight: 700;
+  margin-bottom: 54px;
+  color: var(--bg-color);
+  text-transform: capitalize;
+}
+.pre-heading {
+  color: var(--bg-secondary);
+  letter-spacing: 2px;
+  font-size: 1rem;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+/* Navbar Start */
+.navbar {
+  transition: all 0.5s;
+}
+.nav-color {
+  background: linear-gradient(135deg, #e0f2fe 0%, #f0f9ff 100%);
+  box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+  transition: all ease-in-out 0.3s;
+}
+.bg-transparent {
+  transition: all ease-in-out 0.3s;
+}
+.navbar .navbar-brand img {
+  max-width: 35px;
+  object-fit: cover;
+}
+.navbar .navbar-nav .nav-link {
+  /* padding: 10px 18px; */
+  color: var(--bg-secondary);
+  border: 2px solid transparent;
+  transition: 0.3s ease;
+  border-radius: 25px 8px 25px 8px;
+}
+.navbar .navbar-nav .nav-link.active-scroll,
+.navbar .navbar-nav .nav-link:hover {
+  background: var(--bg-secondary);
+  color: var(--white-color);
+}
+/* Navbar End */
+
+/* Home Start */
+.home-section {
+  min-height: 100vh;
+  background-position: center;
+  background-attachment: fixed;
+  background-image: url("img/bg-weather.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+.home-section .content h2 {
+  font-size: 50px;
+  font-weight: 700;
+  line-height: 73px;
+}
+.home-section .content p {
+  font-size: 16px;
+  font-weight: 200;
+  line-height: 30px;
+  margin-bottom: 40px;
+}
+.home-section .content .btn-primary {
+  padding: 12px 28px;
+  font-weight: 500;
+  border-radius: 30px;
+  background: var(--button-color);
+  color: var(--white-color);
+  transition: all 0.3s ease;
+}
+.home-section .content .btn-primary:hover {
+  background: var(--button-color-hover);
+}
+.home-section .content .btn-secondary {
+  padding: 12px 28px;
+  font-weight: 500;
+  border-radius: 30px;
+  background: transparent;
+  color: var(--white-color);
+  border: 2px solid var(--white-color);
+}
+.home-section .content .btn-secondary:hover {
+  background: rgba(255, 2555, 255, 0.15);
+}
+/* Home End */
+/* About Start */
+.about-section {
+  padding: 5rem 0;
+}
+.about-section .content {
+  padding-left: 68px;
+}
+.about-section .content .deskripsi {
+  color: var(--text-primary);
+}
+.about-section .content .btn-discover {
+  padding: 10px 20px;
+  background: var(--button-color);
+  color: var(--white-color);
+  font-weight: 600;
+}
+.about-section .content .btn-discover:hover {
+  background: var(--button-color-hover);
+  color: var(--white-color);
+}
+.about-section .arrow-icon {
+  transition: transform 0.3s ease;
+}
+
+.about-section .btn-discover:hover + .arrow-icon {
+  transform: translateX(6px);
+}
+/* About End */
+/* FAQ Start */
+.faq-section {
+  padding: 5rem 0;
+}
+.faq-section .accordion .accordion-button {
+  background: var(--button-color) !important;
+  color: var(--white-color);
+}
+.faq-section .accordion .accordion-button::after {
+  background-color: var(--white-color) !important;
+  color: var(--bg-color);
+  border-radius: 50%;
+}
+/* FAQ End */
+
+/* Weather Start */
+.weather-section {
+  padding: 5rem 0;
+  background: #f0f9ff;
+}
+.weather-section .p-4 {
+  background: var(--white-color);
+  color: var(--text-primary);
+  border-radius: 24px;
+  box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1);
+}
+.weather-section .hallo-text {
+  font-size: 18px;
+  color: var(--text-secondary);
+}
+.weather-section .sapaan-text {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+.weather-section input {
+  padding: 12px 86px 12px 24px;
+  border-radius: 36px;
+  background: #f1f5f9;
+  color: var(--text-primary);
+  border: 1px solid #e2e8f0;
+}
+.weather-section input::placeholder {
+  color: var(--text-tertiary);
+}
+.weather-section .suhu-mencapai {
+  color: var(--text-secondary);
+}
+.weather-section .tanggal-hari-wrapper .hari {
+  font-size: 36px;
+  font-weight: 500;
+}
+.weather-section .tanggal-hari-wrapper .tanggal {
+  font-size: 1rem;
+}
+.weather-section .gambar-cuaca {
+  gap: 93px;
+}
+.weather-section .gambar-cuaca .suhu {
+  font-size: 40px;
+}
+.weather-section .gambar-cuaca .kondisi-cuaca {
+  font-size: 20px;
+}
+.weather-section .cuaca-negara-lain {
+  display: flex;
+  align-items: center;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  gap: clamp(16px, 8vw, 96px);
+  padding: 24px 35px 24px 24px;
+  border-radius: 24px;
+}
+.weather-section .cuaca-negara-lain .negara,
+.weather-section .cuaca-negara-lain .ket-cuaca {
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.weather-section .box-info-cuaca {
+  padding: 22px 1rem;
+  border-radius: 24px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+}
+.weather-section .box-info-cuaca .hari {
+  position: relative;
+}
+.weather-section .box-info-cuaca .hari::after {
+  content: "";
+  position: absolute;
+  bottom: -12px;
+  left: 0;
+  width: 100%;
+  height: 2px; /* ketebalan border */
+  background: linear-gradient(to right, #e0f2fe 0%, #7dd3fc 49%, #e0f2fe 100%);
+}
+.weather-section .box-info-cuaca .img-fluid {
+  max-width: 72px;
+}
+.weather-section .box-info-cuaca .hari {
+  font-size: 14px;
+}
+.weather-section .box-info-cuaca .suhu {
+  font-size: 18px;
+}
+
+.weather-section .box-highlight-wrapper .jam {
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+.weather-section .box-highlight-wrapper .box-highlight {
+  padding: 1rem 22px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 1rem;
+}
+.weather-section .box-highlight-wrapper .box-fenomena-alam {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  gap: 71px;
+  padding: 22px 1rem;
+  border-radius: 24px;
+}
+/* Weather End */
+
+/* Contact Start */
+.contact-section {
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.08);
+}
+.contact-section .image-section {
+  min-height: 350px;
+  background-image: url("img/gedung_BMKG.jpg");
+  background-size: cover;
+  background-position: center;
+}
+.contact-section .form-section {
+  padding: 50px 40px;
+}
+.contact-section .form-label {
+  display: flex;
+  align-items: center;
+  font-size: 16px;
+  color: var(--text-secondary);
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+.contact-section .btn-book {
+  width: 100%;
+  padding: 1rem;
+  background: var(--button-color);
+  color: white;
+  border: none;
+  border-radius: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  text-transform: capitalize;
+  letter-spacing: 1.5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 10px;
+}
+
+.contact-section .btn-book:hover {
+  background: var(--button-color-hover);
+  box-shadow: 0 4px 12px rgba(14, 165, 233, 0.3);
+}
+.contact-section .form-label i {
+  color: var(--bg-color);
+  margin-right: 8px;
+  font-size: 16px;
+}
+/* Date input styling */
+input[type="date"]::-webkit-calendar-picker-indicator {
+  opacity: 0.5;
+  cursor: pointer;
+}
+
+input[type="date"] {
+  color: var(--text-tertiary);
+}
+/* Contact End */
+/* ========================================
+FOOTER SECTION
+========================================== */
+.footer-section {
+  padding: 5rem 0 2rem;
+  background: linear-gradient(135deg, #e0f2fe 0%, #f0f9ff 100%);
+  position: relative;
+}
+
+.footer-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(to right, transparent, #7dd3fc, transparent);
+}
+
+.footer-section .footer-logo {
+  max-width: 72px;
+  height: auto;
+  filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.1));
+}
+
+.footer-section .footer-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--bg-secondary);
+  margin-bottom: 1.5rem;
+  position: relative;
+  padding-bottom: 0.75rem;
+}
+
+.footer-section .footer-title::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 40px;
+  height: 3px;
+  background: linear-gradient(to right, #0ea5e9, #7dd3fc);
+  border-radius: 2px;
+}
+
+.footer-section .footer-description {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.footer-section .icon-item {
+  color: var(--text-secondary);
+  transition: all 0.3s ease;
+}
+
+.footer-section .icon-item:hover {
+  color: var(--bg-color);
+  transform: translateX(5px);
+}
+
+.footer-section .icon-wrapper {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--white-color);
+  border-radius: 12px;
+  color: var(--bg-color);
+  font-size: 1.2rem;
+  box-shadow: 0 2px 8px rgba(14, 165, 233, 0.15);
+  transition: all 0.3s ease;
+  flex-shrink: 0;
+}
+
+.footer-section .icon-item:hover .icon-wrapper {
+  background: var(--bg-color);
+  color: var(--white-color);
+  transform: scale(1.1);
+  box-shadow: 0 4px 12px rgba(14, 165, 233, 0.3);
+}
+
+.footer-section .footer-link {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--text-secondary);
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+
+.footer-section .footer-link i {
+  color: var(--bg-color);
+  transition: transform 0.3s ease;
+}
+
+.footer-section .footer-link:hover {
+  color: var(--bg-color);
+  padding-left: 8px;
+}
+
+.footer-section .footer-link:hover i {
+  transform: translateX(4px);
+}
+
+.footer-section .newsletter-form {
+  margin-top: 1rem;
+}
+
+.footer-section .input-group {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.footer-section .newsletter-input {
+  border: none;
+  padding: 1rem 1.25rem;
+  font-size: 0.9rem;
+  background: var(--white-color);
+  color: var(--text-primary);
+}
+
+.footer-section .newsletter-input:focus {
+  box-shadow: none;
+  outline: none;
+}
+
+.footer-section .newsletter-input::placeholder {
+  color: var(--text-tertiary);
+}
+
+.footer-section .newsletter-btn {
+  padding: 1rem 1.5rem;
+  background: linear-gradient(135deg, #0ea5e9, #0284c7);
+  border: none;
+  color: var(--white-color);
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+}
+
+.footer-section .newsletter-btn:hover {
+  background: linear-gradient(135deg, #0284c7, #0369a1);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(14, 165, 233, 0.4);
+}
+
+.footer-section .footer-bottom {
+  border-top: 1px solid rgba(125, 211, 252, 0.3);
+  margin-top: 3rem;
+}
+
+.footer-section .copyright {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.footer-section .copyright-link {
+  color: var(--bg-color);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.footer-section .copyright-link:hover {
+  color: #0284c7;
+  text-decoration: underline;
+}
+
+/* ========================================
+RESPONSIVE
+========================================== */
+@media screen and (max-width: 811px) {
+  .home-section .content h2 {
+    font-size: 44px;
+    line-height: 64px;
+  }
+  .home-section .content p {
+    font-size: 15px;
+    line-height: 28px;
+    font-weight: 200;
+  }
+}
+
+/* Tablet Portrait (≤768px) */
+@media screen and (max-width: 769px) {
+  .home-section .content h2 {
+    font-size: 38px;
+    line-height: 55px;
+  }
+  .home-section .content p {
+    font-size: 14px;
+    line-height: 26px;
+    font-weight: 300;
+  }
+  .contact-section .form-section {
+    padding: 40px 30px;
+  }
+
+  .contact-section .image-section {
+    min-height: 300px;
+  }
+  .footer-section {
+    padding: 3rem 0 1.5rem;
+  }
+
+  .footer-section .footer-title {
+    font-size: 1.1rem;
+  }
+
+  .footer-section .icon-wrapper {
+    width: 36px;
+    height: 36px;
+    font-size: 1rem;
+  }
+
+  .footer-section .newsletter-input {
+    padding: 0.875rem 1rem;
+  }
+
+  .footer-section .newsletter-btn {
+    padding: 0.875rem 1.25rem;
+  }
+}
+
+/* Mobile Large (≤576px) */
+@media screen and (max-width: 577px) {
+  .home-section .content h2 {
+    font-size: 32px;
+    line-height: 46px;
+  }
+  .home-section .content p {
+    font-size: 14px;
+    line-height: 24px;
+    font-weight: 300;
+  }
+}
+
+/* Mobile Small (≤425px) */
+@media screen and (max-width: 426px) {
+  .home-section .content h2 {
+    font-size: 28px;
+    line-height: 40px;
+  }
+  .home-section .content p {
+    font-size: 13px;
+    line-height: 22px;
+    font-weight: 300;
+  }
+}

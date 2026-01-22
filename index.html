@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+    <!-- Logo Title Bar -->
+    <link rel="icon" href="img/LogoBMKG-removebg-preview.png" type="image/x-icon" />
+    <!-- Link Icon -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css"/>
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet"/>
+    <!-- Link AOS -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <!-- Link Swiper.js -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+    <title>Weather Web</title>
+  </head>
+  <body id="home">
+    <!-- Navbar -->
+    <nav
+      class="navbar navbar-expand-lg fixed-top nav-color bg-transparent"
+    >
+      <div class="container">
+        <a class="navbar-brand" href="#">
+          <img
+            src="img/LogoBMKG-removebg-preview.png"
+            alt="Logo"
+            class="d-inline-block img-fluid"
+          />
+        </a>
+        <button
+          class="navbar-toggler bg-white shadow-none"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto d-flex gap-3 text-center pt-lg-0 pt-4">
+            <li class="nav-item">
+              <a class="nav-link" href="#home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#weather">Weather</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#faq">FAQ</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="home-section section" id="home">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-12">
+            <div class="content position-relative text-center">
+              <h2 class="text-white mb-4" data-aos="fade-down" data-aos-duration="700">Stay Ahead with Real-Time Weather Insights</h2>
+              <p class="text-white" data-aos="fade-up" data-aos-duration="700" data-aos-delay="150">At Skynow, we provide accurate, real-time weather insights that help you plan your day with confidence. From temperature and humidity to wind speed and UV index, our forecast are designed to keep you informed anytime, anywhere.</p>
+              <div class="d-flex align-items-center justify-content-center gap-2">
+                <a href="#" class="btn-primary text-decoration-none d-flex align-items-center justify-content-center gap-2" data-aos="fade-right" data-aos-duration="600" data-aos-delay="300"><i class="ri-sun-fill"></i> Check Weather</a>
+                <a href="#" class="btn-secondary text-decoration-none" data-aos="fade-left" data-aos-duration="600" data-aos-delay="300">Contact Us</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Hero -->
+     
+    <!-- About -->
+    <section class="about-section section" id="about">
+      <div class="container">
+        <div class="row g-3">
+          <div class="col-lg-5 col-12">
+            <img src="img/gedung_BMKG.jpg" alt="" class="img-fluid rounded" data-aos="fade-right" data-aos-duration="1000">
+          </div>
+          <div class="col-lg-7 col-12">
+            <div class="content ps-lg-5" data-aos="fade-left" data-aos-duration="1000">
+              <span class="pre-heading">about us</span>
+              <h3 class="heading mb-4">Trusted Weather & Climate Data</h3>
+              <p class="mb-4">Dari prakiraan cuaca harian peringatan dini gempa dan tsunami, BMKG hadir untuk membantu masyarakat tetap siap menghadapi perubahan alam. Kami menggabungkan data ilmiah dengan teknologi digital agar informasi bisa diakses kapan pun dan di mana pun.</p>
+              <div class="row g-2 mb-4">
+                <div class="col-lg-6 col-12">
+                  <div class="d-flex align-items-center gap-2 mb-3">
+                    <i class="ri-check-fill"></i>
+                    <span class="text-capitalize">real-time weather update</span>
+                  </div>
+                  <div class="d-flex align-items-center gap-2 mb-3">
+                    <i class="ri-check-fill"></i>
+                    <span class="text-capitalize">real-time weather update</span>
+                  </div>
+                </div>
+                <div class="col-lg-6 col-12">
+                  <div class="d-flex align-items-center gap-2 mb-3">
+                    <i class="ri-check-fill"></i>
+                    <span class="text-capitalize">real-time weather update</span>
+                  </div>
+                  <div class="d-flex align-items-center gap-2 mb-3">
+                    <i class="ri-check-fill"></i>
+                    <span class="text-capitalize">real-time weather update</span>
+                  </div>
+                </div>
+              </div>
+            <div class="d-flex align-items-center gap-3">
+              <a href="#" class="text-decoration-none btn-discover">Discover More</a>
+              <img src="img/Right Arrow.png" alt="" class="img-fluid arrow-icon">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- About -->
+
+    <!-- Weather -->
+    <section class="weather-section section" id="weather">
+      <div class="container">
+        <div class="d-flex align-items-center justify-content-between mb-4">
+          <div class="d-flex flex-column gap-1" data-aos="zoom-in" data-aos-delay="300" dato-aos-offset="-1">
+            <span class="hallo-text">Hello everyone!</span>
+            <span class="sapaan-text">Good Morning</span>
+          </div>
+          <div class="d-flex align-items-center gap-3" data-aos="zoom-in" data-aos-delay="300" dato-aos-offset="-1">
+            <form id="weather-search-form" class="position-relative flex-grow-1">
+              <input type="search" class="form-control" id="city-search" placeholder="Search Your Location">
+              <i class="ri-search-line position-absolute top-50 end-0 translate-middle-y me-3" style="font-size: 32px;"></i>
+            </form>
+            <img src="img/guest_profil.png" alt="" class="foto-profil" style="max-width: 56px;">
+          </div>
+        </div>
+        
+        <div class="row g-4">
+          <div class="col-lg-5 col-md-12 col-12" data-aos="fade-up" data-aos-duration="800">
+            <div class="p-4 mb-4">
+              <div class="d-flex align-items-center gap-2 mb-2">
+                <i class="ri-map-pin-line"></i>
+                <span class="pin-location text-capitalize">Sidoarjo, Indonesia</span>
+              </div>
+              <div class="tanggal-hari-wrapper text-capitalize d-flex flex-column gap-1 mb-4">
+                <span class="hari">sunday</span>
+                <span class="tanggal">14 oktober 2025</span>
+              </div>
+              <div class="gambar-cuaca d-flex align-items-center justify-content-end">
+                <img src="img/Rain cloud.png" alt="" class="img-fluid">
+                <div class="d-flex flex-column gap-5">
+                  <div class="d-flex flex-column">
+                    <span class="suhu fw-medium">28°C</span>
+                    <span class="suhu-mencapai text-end fs-4 fw-medium">/28°C</span>
+                  </div>
+                  <div class="d-flex flex-column gap-1">
+                    <span class="kondisi-cuaca fw-medium">Heavy Rain</span>
+                    <span class="">Feels like 31°</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+    
+            <div class="p-4" data-aos="fade-up" data-aos-duration="700" data-aos-delay="150">
+              <div class="d-flex align-items-center justify-content-between text-capitalize mb-4" >
+                <span class="fs-4 fw-semibold">Others Countries</span>
+                <div class="d-flex align-items-center gap-2">
+                  <span class="lihat-semua fw-semibold">See All</span>
+                  <i class="ri-arrow-drop-down-line"></i>
+                </div>
+              </div>
+              <div class="d-flex flex-column gap-3">
+                <div class="cuaca-negara-lain justify-content-center">
+                  <div class="d-flex flex-column gap-2 text-capitalize">
+                    <span class="negara">autralia</span>
+                    <span class="kota fs-4">canberra</span>
+                    <span class="ket-cuaca">sunny</span>
+                  </div>
+                  <img src="img/sunny weather.png" class="img-fluid" alt="">
+                  <div class="">
+                    <p class="fs-6"><span class="fs-5 fw-semibold">32°</span>/24°</p>
+                  </div>
+                </div>
+                <div class="cuaca-negara-lain justify-content-center">
+                  <div class="d-flex flex-column gap-2 text-capitalize">
+                    <span class="negara">japan</span>
+                    <span class="kota fs-4">tokyo</span>
+                    <span class="ket-cuaca">mostly sunny</span>
+                  </div>
+                  <img src="img/Mostly sunny.png" class="img-fluid" alt="">
+                  <div class="">
+                    <p class="fs-6"><span class="fs-5 fw-semibold">30°</span>/19°</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-7 col-md-12 col-12" data-aos="fade-up" data-aos-duration="800">
+            <div class="p-4 mb-4">
+              <p class="mb-4 fw-semibold fs-4">Today’s Highlight</p>
+              <div class="row g-3 box-highlight-wrapper align-items-center">
+                <div class="col-lg-3 col-md-6 col-sm-6 ">
+                  <div class="box-highlight d-flex align-items-center justify-content-center flex-column" data-aos="fade-up" data-aos-duration="600" data-aos-delay="100">
+                    <div class="d-flex align-items-center gap-2">
+                      <i class="ri-windy-fill"></i>
+                      <p class="mb-0 fw-medium">wind status</p>
+                    </div>
+                    <div class="">
+                      <p class="fw-semibold mb-0" style="font-size: 14px;"><span class="fs-4">7.90</span> km/h</p>
+                    </div>
+                    <div>
+                      <p class="mb-0 jam">9.00 AM</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                  <div class="box-highlight d-flex align-items-center justify-content-center flex-column" data-aos="fade-up" data-aos-duration="600" data-aos-delay="100">
+                    <div class="d-flex align-items-center gap-2">
+                      <i class="ri-contrast-drop-fill"></i>
+                      <p class="mb-0 fw-medium">humidty</p>
+                    </div>
+                    <div class="">
+                      <p class="fw-semibold mb-0" style="font-size: 14px;"><span class="fs-4">85</span> %</p>
+                    </div>
+                    <div>
+                      <p class="mb-0 jam">Humidty is good</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-6 col-md-12 col-12">
+                  <div class="box-fenomena-alam d-flex align-items-center justify-content-center" data-aos="fade-left" data-aos-duration="700">
+                    <img src="img/Sunrise.png" alt="" class="">
+                    <div class="d-flex flex-column gap-2 text-capitalize">
+                      <span class="ket-fenomena-alam fw-medium">sunrise</span>
+                      <span class="waktu-fenomena-alam fw-semibold fs-4">4:50 AM</span>
+                    </div>
+                  </div>
+                </div>
+  
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                  <div class="box-highlight d-flex align-items-center justify-content-center flex-column" data-aos="fade-up" data-aos-duration="600" data-aos-delay="100">
+                    <div class="d-flex align-items-center gap-2">
+                      <i class="ri-temp-hot-fill"></i>
+                      <p class="mb-0 fw-medium">UV Index</p>
+                    </div>
+                    <div class="">
+                      <p class="fw-semibold mb-0" style="font-size: 14px;"><span class="fs-4">4</span> UV</p>
+                    </div>
+                    <div>
+                      <p class="mb-0 jam">Moderat UV</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                  <div class="box-highlight d-flex align-items-center justify-content-center flex-column" data-aos="fade-up" data-aos-duration="600" data-aos-delay="100">
+                    <div class="d-flex align-items-center gap-2">
+                      <i class="ri-eye-fill"></i>
+                      <p class="mb-0 fw-medium">Visibility</p>
+                    </div>
+                    <div class="">
+                      <p class="fw-semibold mb-0" style="font-size: 14px;"><span class="fs-4">5</span> km</p>
+                    </div>
+                    <div>
+                      <p class="mb-0 jam">9:00 AM</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-6 col-md-12 col-12">
+                  <div class="box-fenomena-alam d-flex align-items-center justify-content-center" data-aos="fade-left" data-aos-duration="700">
+                    <img src="img/Sunset.png" alt="" class="">
+                    <div class="d-flex flex-column gap-2 texca">
+                      <span class="ket-fenomena-alam fw-medium">sunset</span>
+                      <span class="waktu-fenomena-alam fw-semibold fs-4">6:45 PM</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="box-highlight-wrapper d-flex align-items-center text-capitalize flex-wrap" style="gap: 18px;">
+              </div>
+            </div>
+            <div class="p-4" data-aos="fade-up" data-aos-duration="700">
+              <p class="mb-4 fw-semibold fs-4">10 Day Forecast</p>
+
+              <!-- Swiper Container -->
+              <div class="swiper forecast-swiper">
+                <div class="swiper-wrapper">
+                  <!-- Slide 1 -->
+                  <div class="swiper-slide">
+                    <div class="info-cuaca-wrapper">
+                      <div class="box-info-cuaca text-capitalize d-flex flex-column align-items-center gap-3">
+                        <span class="fw-medium hari">Today</span>
+                        <img src="img/Rain cloud.png" alt="" class="img-fluid">
+                        <span class="fw-medium suhu">28°C</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Slide 2 -->
+                  <div class="swiper-slide">
+                    <div class="info-cuaca-wrapper">
+                      <div class="box-info-cuaca text-capitalize d-flex flex-column align-items-center gap-3">
+                        <span class="fw-medium hari">Mon</span>
+                        <img src="img/Mostly sunny.png" alt="" class="img-fluid">
+                        <span class="fw-medium suhu">31°C</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Slide 3 -->
+                  <div class="swiper-slide">
+                    <div class="info-cuaca-wrapper">
+                      <div class="box-info-cuaca text-capitalize d-flex flex-column align-items-center gap-3">
+                        <span class="fw-medium hari">Tue</span>
+                        <img src="img/storm.png" alt="" class="img-fluid">
+                        <span class="fw-medium suhu">27°C</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Slide 4 -->
+                  <div class="swiper-slide">
+                    <div class="info-cuaca-wrapper">
+                      <div class="box-info-cuaca text-capitalize d-flex flex-column align-items-center gap-3">
+                        <span class="fw-medium hari">Wed</span>
+                        <img src="img/storm.png" alt="" class="img-fluid">
+                        <span class="fw-medium suhu">29°C</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Slide 5 -->
+                  <div class="swiper-slide">
+                    <div class="info-cuaca-wrapper">
+                      <div class="box-info-cuaca text-capitalize d-flex flex-column align-items-center gap-3">
+                        <span class="fw-medium hari">Thu</span>
+                        <img src="img/Mostly sunny.png" alt="" class="img-fluid">
+                        <span class="fw-medium suhu">32°C</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Slide 6 -->
+                  <div class="swiper-slide">
+                    <div class="info-cuaca-wrapper">
+                      <div class="box-info-cuaca text-capitalize d-flex flex-column align-items-center gap-3">
+                        <span class="fw-medium hari">Fri</span>
+                        <img src="img/Mostly sunny.png" alt="" class="img-fluid">
+                        <span class="fw-medium suhu">32°C</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Weather -->
+
+    <!-- faq -->
+    <section class="faq-section section" id="faq">
+      <div class="container">
+        <span class="pre-heading d-block text-center" data-aos="fade-down" data-aos-duration="700" data-aos-offset="-1">faq</span>
+        <h3 class="heading text-center" data-aos="fade-down" data-aos-duration="700" data-aos-offset="-1">questions about BMKG</h3>
+          <div class="accordion" id="accordionExample">
+            <div class="row row-cols-md-2 row-cols-1 g-4">
+              <div class="col" data-aos="fade-right" data-aos-duration="800" data-aos-delay="200" dato-aos-offset="0">
+                <div class="accordion-item">
+                  <h2 class="accordion-header">
+                    <button
+                      class="accordion-button collapsed fw-bold lh-lg"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#collapseOne"
+                      aria-expanded="true"
+                      aria-controls="collapseOne"
+                    >
+                      Bagaimana cara mengakses informasi dan layanan BMKG?
+                    </button>
+                  </h2>
+                  <div
+                    id="collapseOne"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#accordionExample"
+                  >
+                    <div class="accordion-body">
+                      Ada beberapa cara untuk mengakses informasi dari BMKG:
+                      <ul>
+                        <li><strong>Website Resmi: </strong>bmkg.go.id untuk info cuaca, gempa, tsunami, dan iklim.</li>
+                        <li><strong>Aplikasi Mobile: </strong>Download "Info BMKG" di Google Play Store App Store.</li>
+                        <li><strong>Media Sosial Resmi: </strong>Twitter @infoBMKG, Instagram @infoBMKG, Facebook @infoBMKG, Tiktok @infoBMKG</li>
+                        <li><strong>PTSP BMKG: </strong>Untuk layanan data khsusus, kalibrasi alat, atau analisis cuaca, bisa menghubungi Pelayanan Terpadu Satu Pintu di Jalana Angkasa I No.2 Kemayoran, Jakarta Pusat, atau via email ptsp@bmkg.go.ig WA 081382321504</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col" data-aos="fade-left" data-aos-duration="800" data-aos-delay="200" dato-aos-offset="0">
+                <div class="accordion-item">
+                  <h2 class="accordion-header">
+                    <button
+                      class="accordion-button collapsed fw-bold lh-lg"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#collapseTwo"
+                      aria-expanded="true"
+                      aria-controls="collapseTwo"
+                    >
+                      Apakah BMKG bisa memprediksi gempa bumi?
+                    </button>
+                  </h2>
+                  <div
+                    id="collapseTwo"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#accordionExample"
+                  >
+                    <div class="accordion-body">
+                      Tidak, sampai saat ini belum ada ahli atau institusi di dunia yang mampu memprediksi kapan tepatnya gempa bumi akan terjadi. Yang bisa dilakukan BMKG adalah memberikan informasi cepat ketika gempa terjadi, termasuk magnitudo, lokasi episenter, kedalaman, dan potensi tsunami. BKMG juga memberikan informasi tentang gempa susulan (aftershock) setelah gempa utama terjadi. BMKG adalah satu-satunya institusi yang berwenang mengeluarkan informasi resmi tentang kejadian gempa bumi di Indonesia.
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col" data-aos="fade-right" data-aos-duration="800" data-aos-delay="200" dato-aos-offset="0">
+                <div class="accordion-item">
+                  <h2 class="accordion-header">
+                    <button
+                      class="accordion-button collapsed fw-bold lh-lg"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#collapseThree"
+                      aria-expanded="true"
+                      aria-controls="collapseThree"
+                    >
+                      Gempa seperti apa yang bisa menyebabkan tsunami?
+                    </button>
+                  </h2>
+                  <div
+                    id="collapseThree"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#accordionExample"
+                  >
+                    <div class="accordion-body">
+                      Tidak semua gempa bumi bisa menyebabkan tsunami. Kriteria gempa yang berpotensi tsunami adalah:
+                      <ul>
+                        <li>Pusat gempa terletak di dasar laut</li>
+                        <li>Kekuatan gempa > 7.0-7.2 Skala Ritcher</li>
+                        <li>Kedalaman pusat gempa < 50-100km</li>
+                        <li>Terjadi deformasi vertikal di dasar laut (sesar naik atau sesar turun)</li>
+                      </ul>
+                      Tanda-tanda awal tsunami:
+                      <ul>
+                        <li>Gempa bumi kuat</li>
+                        <li>Terdengar suara gemuruh dari laut</li>
+                        <li>Terlihat gelombang laut panjang berwarna pekat</li>
+                      </ul>
+                      BMKG memiliki Sistem Peringatan Dini Tsunami di Indonesia (InaTEWS) untuk memberikan peringatan dini kepada masyarakat.
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col" data-aos="fade-left" data-aos-duration="800" data-aos-delay="200" dato-aos-offset="0">
+                <div class="accordion-item">
+                  <h2 class="accordion-header">
+                    <button
+                      class="accordion-button collapsed fw-bold lh-lg"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#collapseFour"
+                      aria-expanded="true"
+                      aria-controls="collapseFour"
+                    >
+                      Bagaimana cara mengajukan permohonan data atau layanan BMKG?
+                    </button>
+                  </h2>
+                  <div
+                    id="collapseFour"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#accordionExample"
+                  >
+                    <div class="accordion-body">
+                      Untuk mahasiswa yang melakukan penelitian, BMKG menyediakan layanan data dengan tarif nol rupiah (gratis) dengan syarat:
+                      <ul>
+                        <li>Surat pengantar dari institusi</li>
+                        <li>Surat pernyataan</li>
+                        <li>Surat permohonan</li>
+                        <li>Proposal penelitian yang usdah dijilid dengan lembar pengesahan dosen</li>
+                        <li>Fotocopy KTM dan KTP</li>
+                      </ul>
+                      Untuk keperluan komersial atau perusahan, prosesnya:
+                      <ul>
+                        <li>Datang ke PTSP BMKG atau kirim email ke ptsp@bmkg.go.id</li>
+                        <li>Membawa surat permohonan (ditandatangani dan distempel), surat tugas, dan fotocopy KTP</li>
+                        <li>Melakukan pembayaran sesuai tarif yang berlaku</li>
+                        <li>Waktu pengerjaan sekitar 14 harii kerja (untuk analisis cuaca 14 hari per lokasi per hari)</li>
+                        <li>Jam Operasional PTSP: Senin-Jumat, 09.00-15.00 WIB (istirahat 12.00-13.00 WIB)</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col" data-aos="fade-right" data-aos-duration="800" data-aos-delay="200" dato-aos-offset="0">
+                <div class="accordion-item">
+                  <h2 class="accordion-header">
+                    <button
+                      class="accordion-button collapsed fw-bold lh-lg"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#collapseFive"
+                      aria-expanded="true"
+                      aria-controls="collapseFive"
+                    >
+                      Kenapa prakiraan cuaca BMKG tidak akurat atau meleset?
+                    </button>
+                  </h2>
+                  <div
+                    id="collapseFive"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#accordionExample"
+                  >
+                    <div class="accordion-body">
+                      Prakiraan cuaca adalah perhitungan probabilitas berdasarkan pemodelan matematis dan anlisis data yang sangat kompleks dan dinamis. Bberapa faktor yang mempengaruhi:
+                      <ul>
+                        <li>Cuaca dipengaruhi banyak faktor yang bisa berubah dengan cepat</li>
+                        <li>Indonesia memiliki kondisi geografis unik dengan ribuan pulau dan perairan luas yang membuat pemodelan lebih menantang</li>
+                        <li>Cuaca bersifat chaos, perubahan kecil pada konsisi awal bisa menghasilkan hasil yang berbeda</li>
+                        <li>Teknologi dan akurasi terus berkembang, namun 100% akurat masih sangat sulit dicapai dalam sains meteorologi</li>
+                      </ul>
+                      BMKG terus meningkatkan teknologi observasi dan pemodelan untuk meningkatkan akurasi prakiraan cuaca.
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col" data-aos="fade-left" data-aos-duration="800" data-aos-delay="200" dato-aos-offset="0">
+                <div class="accordion-item">
+                  <h2 class="accordion-header">
+                    <button
+                      class="accordion-button collapsed fw-bold lh-lg"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#collapseSix"
+                      aria-expanded="true"
+                      aria-controls="collapseSix"
+                    >
+                      Apa yang harus dilakukan saat menerima peringatan dini cuaca/gempa?
+                    </button>
+                  </h2>
+                  <div
+                    id="collapseSix"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#accordionExample"
+                  >
+                    <div class="accordion-body">
+                      <strong>Untuk peringatan dini ekstrem </strong>(hujan lebat, angin kencang, gelombang tinggi):
+                      <ul>
+                        <li>Perhatikan info update dari BMKG secara berkala</li>
+                        <li>Hindari aktivitas outdoor yang berisiko</li>
+                        <li>Waspada terhadap potensi banjir, tanha longsor, atau pohon tumbang</li>
+                        <li>Nelayan dan pelaut hindari berlayar</li>
+                      </ul>
+                      <strong>Untuk gempa bumi dan tsunami: </strong>
+                      <ul>
+                        <li>Jika di dalam bangunan, maka berlindung di bawah meja yang kuat, dan jauhi jendela kaca</li>
+                        <li>Setelah gempa berhenti, segera keluar dari bangunan menuju ke tempat terbuka dengan tertib</li>
+                        <li>Jika dekat pantai dan gempa terasa kuat, harap segera evakuasi ke dtaaran tinggi tanpa menunggu peringatan</li>
+                        <li>Dengarkan informasi resmi dari BMKG melalui radio/TV/media sosial</li>
+                        <li>Jangan mudah percaya isu atau berita yang tidak jelas sumbernya</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+      </div>
+    </section>
+    <!-- faq -->
+
+    <!-- Contact-->
+    <section class="contact-section section" id="contact">
+      <div class="row g-4">
+        <div class="col-lg-6 col-md-12 col-sm-12 form-section">
+          <span class="pre-heading" data-aos="fade-down" data-aos-duration="600">Get in Touch with BMKG</span>
+          <h3 class="heading mb-5" data-aos="fade-up" data-aos-duration="600" data-aos-delay="100">Contact Us</h3>
+
+          <form action="/" class="">
+            <div class="row g-4 mb-4">
+              <div class="col-md-6 col-sm-12" data-aos="fade-up" data-aos-duration="600" data-aos-delay="150">
+                <label  class="form-label d-flex align-items-center fw-medium">
+                  <i class="ri-user-fill"></i> Name
+                </label>
+                <input type="text" class="form-control" placeholder="Masukkan Nama">
+              </div>
+              <div class="col-md-6 col-sm-12" data-aos="fade-up" data-aos-duration="600" data-aos-delay="200">
+                <label  class="form-label d-flex align-items-center fw-medium">
+                  <i class="ri-mail-fill"></i> Email
+                </label>
+                <input type="email" class="form-control" placeholder="Masukkan Email">
+              </div>
+              <div class="col-md-6 col-sm-12" data-aos="fade-up" data-aos-duration="600" data-aos-delay="250">
+                <label  class="form-label d-flex align-items-center fw-medium">
+                  <i class="ri-calendar-fill"></i> Check In Date
+                </label>
+                <input type="date" class="form-control" placeholder="mm / dd / yyyy">
+              </div>
+              <div class="col-md-6 col-sm-12" data-aos="fade-up" data-aos-duration="600" data-aos-delay="300">
+                <label  class="form-label d-flex align-items-center fw-medium">
+                  <i class="ri-calendar-fill"></i> Check Out Date
+                </label>
+                <input type="date" class="form-control" placeholder="mm / dd / yyyy">
+              </div>
+            </div>
+            <button type="submit" class="btn-book" data-aos="fade-up" data-aos-duration="600" data-aos-delay="350">Send Now</button>
+          </form>
+        </div>
+        <div class="col-lg-6 col-md-12 col-sm-12 image-section" data-aos="fade-left" data-aos-duration="800" data-aos-delay="200"></div>
+      </div>
+      <!-- <div class="container">
+      </div> -->
+    </section>
+    <!-- Contact-->
+
+    <!-- Footer -->
+    <footer class="footer-section">
+  <div class="container">
+    <div class="row g-4 mb-5">
+      <!-- Brand/Logo Column -->
+      <div class="col-lg-3 col-md-6 col-12" data-aos="fade-right" data-aos-duration="1600" data-aos-delay="1000" data-aos-offset="-1">
+        <img src="img/LogoBMKG-removebg-preview.png" alt="BMKG Logo" class="footer-logo mb-4">
+        <p class="footer-description mb-4">Providing accurate and reliable weather information for Indonesia.</p>
+        <div class="d-flex flex-column gap-3">
+          <div class="icon-item d-flex align-items-center gap-3">
+            <div class="icon-wrapper">
+              <i class="ri-phone-fill"></i>
+            </div>
+            <span>(021) 4246321</span>
+          </div>
+          <div class="icon-item d-flex align-items-center gap-3">
+            <div class="icon-wrapper">
+              <i class="ri-mail-fill"></i>
+            </div>
+            <span>info@bmkg.go.id</span>
+          </div>
+          <div class="icon-item d-flex align-items-center gap-3">
+            <div class="icon-wrapper">
+              <i class="ri-map-pin-fill"></i>
+            </div>
+            <span>Jakarta, Indonesia</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Our Links Column -->
+      <div class="col-lg-3 col-md-6 col-12" data-aos="fade-right" data-aos-duration="800" data-aos-delay="400" data-aos-offset="-1">
+        <h5 class="footer-title mb-4">Our Links</h5>
+        <div class="footer-links d-flex flex-column gap-3">
+          <a href="#weather" class="footer-link">
+            <i class="ri-arrow-right-s-line"></i>
+            <span>Weather</span>
+          </a>
+          <a href="#about" class="footer-link">
+            <i class="ri-arrow-right-s-line"></i>
+            <span>About Us</span>
+          </a>
+          <a href="#faq" class="footer-link">
+            <i class="ri-arrow-right-s-line"></i>
+            <span>F.A.Q</span>
+          </a>
+          <a href="#contact" class="footer-link">
+            <i class="ri-arrow-right-s-line"></i>
+            <span>Contact</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Social Media Column -->
+      <div class="col-lg-3 col-md-6 col-12" data-aos="fade-left" data-aos-duration="800" data-aos-delay="400" data-aos-offset="-1">
+        <h5 class="footer-title mb-4">Follow Us</h5>
+        <div class="d-flex flex-column gap-3">
+          <a href="#" class="icon-item d-flex align-items-center gap-3 text-decoration-none">
+            <div class="icon-wrapper social-icon">
+              <i class="ri-instagram-fill"></i>
+            </div>
+            <span>@bmkg_indonesia</span>
+          </a>
+          <a href="#" class="icon-item d-flex align-items-center gap-3 text-decoration-none">
+            <div class="icon-wrapper social-icon">
+              <i class="ri-twitter-x-fill"></i>
+            </div>
+            <span>@infoBMKG</span>
+          </a>
+          <a href="#" class="icon-item d-flex align-items-center gap-3 text-decoration-none">
+            <div class="icon-wrapper social-icon">
+              <i class="ri-facebook-fill"></i>
+            </div>
+            <span>BMKG Official</span>
+          </a>
+          <a href="#" class="icon-item d-flex align-items-center gap-3 text-decoration-none">
+            <div class="icon-wrapper social-icon">
+              <i class="ri-youtube-fill"></i>
+            </div>
+            <span>BMKG Channel</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Newsletter Column -->
+      <div class="col-lg-3 col-md-6 col-12" data-aos="fade-left" data-aos-duration="1600" data-aos-delay="1000" data-aos-offset="-1">
+        <h5 class="footer-title mb-0">Newsletter</h5>
+        <p class="footer-description mb-4">Subscribe to get weather updates & alerts directly to your inbox.</p>
+        <form class="newsletter-form">
+          <div class="input-group">
+            <input type="email" class="form-control newsletter-input" placeholder="Enter your email" required>
+            <button type="submit" class="btn newsletter-btn">
+              <i class="ri-send-plane-fill"></i>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Copyright -->
+    <div class="footer-bottom pt-4">
+      <div class="row align-items-center">
+        <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+          <p class="copyright mb-0">
+            © 2025 <a href="#" class="copyright-link">Farel Exelino</a>. All rights reserved.
+          </p>
+        </div>
+        <div class="col-md-6 text-center text-md-end">
+          <p class="copyright mb-0">
+            Powered by <a href="#" class="copyright-link">Gamelab.id</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+    <!-- Footer -->
+
+    <!-- Link Boostrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Link AOS -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <!-- Link Swiper.js -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
+
+
